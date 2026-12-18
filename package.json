@@ -1,5 +1,5 @@
 {
-  "name": "task-manager",
+  "name": "@taskmanager",
   "private": true,
   "scripts": {
     "build": "turbo run build",
